@@ -155,16 +155,9 @@ The application will open automatically in your browser.
 
 ---
 
-# 📸 Preview
+# 📸 Preview 
 
-> Add screenshots of:
-- Dashboard
-- Charts
-- AI Insights
-- PDF Report
-- Data Cleaning
 
----
 
 # 🎯 Future Improvements
 

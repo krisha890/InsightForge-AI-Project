@@ -38,6 +38,8 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+if "summary" not in st.session_state:
+    st.session_state.summary = ""
 
 # --------------------------------------------------
 # Page Configuration
@@ -739,7 +741,7 @@ color:{status_color};
 
                 with st.spinner("Gemini is analyzing your dataset..."):
 
-                    st.session_state.summary = generate_summary(df, quality, score)
+                    st.session_state.summary = generate_summary(df,quality, score)
 
             if "summary" in st.session_state:
 
@@ -896,7 +898,7 @@ I can understand your dataset and answer questions in plain English.
                 )
 except Exception as e:
 
-    st.error(f"Unable to read file.\n\n{e}")
+    st.exception(e)
 
     st.stop()
 
