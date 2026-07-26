@@ -1,7 +1,12 @@
 import requests
+import os
 
+from dotenv import load_dotenv
 
-API_KEY = ("YOUR API KEY HERE")
+# Load .env from the project root
+load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), "..", ".env"))
+API_KEY = os.getenv("OPENROUTER_API_KEY")
+print(" gemini API_KEY:", API_KEY)
 
 
 def generate_summary(df, quality, score):
@@ -20,23 +25,30 @@ Duplicate Rows: {quality["duplicates"]}
 Numeric Columns: {quality["numeric"]}
 Quality Score: {score}%
 
-Generate the report using exactly this format.
+Generate the report using Markdown only.
+
+Do NOT use HTML.
+Do NOT use CSS.
+Do NOT use <div>, <p>, <h2>, <br> or any HTML tags.
+
+Use exactly this format:
 
 ## Executive Summary
-(2-3 lines)
+(2–3 lines)
 
 ## Key Findings
-• Point 1
-• Point 2
-• Point 3
+- Point 1
+- Point 2
+- Point 3
 
 ## Recommendations
-• Point 1
-• Point 2
-• Point 3
+- Point 1
+- Point 2
+- Point 3
 
 Keep the report professional, concise and suitable for a business report.
 Do NOT include internal reasoning or thinking process.
+Return only the final report.
 """
 
     response = requests.post(
