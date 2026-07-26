@@ -32,7 +32,7 @@ API_KEY = os.getenv("OPENROUTER_API_KEY")
 print("app key:" ,API_KEY)
 
 st.set_page_config(
-    page_title="ReportFlow AI",
+    page_title="InsightForge-AI",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -112,7 +112,7 @@ with st.sidebar:
 <div class="sidebar-logo">
 
 <div class="sidebar-title">
-📊 ReportFlow AI
+📊 InsightForge-AI
 </div>
 
 <div class="sidebar-sub">
@@ -167,7 +167,7 @@ st.markdown("""
 📊
 </div>
 
-<h1>ReportFlow AI</h1>
+<h1>InsightForge AI</h1>
 
 <p style="font-size:22px;font-weight:500;margin-top:10px;">
 AI-Powered Data Analytics Platform
