@@ -159,6 +159,7 @@ The application will open automatically in your browser.
 
 > Add screenshots of:
 - Dashboard
+ ![Home](assets/screenshots/home.png)
 - Charts
 - AI Insights
 - PDF Report
