@@ -96,7 +96,7 @@ ReportFlow-AI/
 Clone the repository
 
 ```bash
-git clone https://github.com/vanshikkkaa/ReportFlow-AI.git
+git clone https://github.com/vanshikkkaa/InsightForge-AI.git
 ```
 
 Move into the project
