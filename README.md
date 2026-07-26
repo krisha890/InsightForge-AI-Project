@@ -157,7 +157,29 @@ The application will open automatically in your browser.
 
 # 📸 Preview 
 
+<<<<<<< HEAD
+=======
+- Home
+![Home](assets/screenshots/home.png)
+- Dashboard
+ ![Home](assets/screenshots/dashboard.png)
+- Charts
+  ![Home](assets/screenshots/analytics.png)
+- AI Insights
+  ![Home](assets/screenshots/AIinsights.png)
+- PDF Report
+  ![Home](assets/screenshots/report.png)
+- Data Cleaning
+  ![Home](assets/screenshots/cleaning.png)
+- AI Chat
+  ![Home](assets/screenshots/chat.png)
+  
+>>>>>>> 07a9ac4da5eef44241a5fd511dab6f29c974f555
 
+
+## 🚀 Live Demo
+
+🌐 **Try ReportFlow AI:** https://reportflow-ai-bezxbsue8ahbpjjqwspidd.streamlit.app/
 
 # 🎯 Future Improvements
 
