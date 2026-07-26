@@ -157,13 +157,21 @@ The application will open automatically in your browser.
 
 # 📸 Preview
 
-> Add screenshots of:
+- Home
+![Home](assets/screenshots/home.png)
 - Dashboard
- ![Home](assets/screenshots/home.png)
+ ![Home](assets/screenshots/dashboard.png)
 - Charts
+  ![Home](assets/screenshots/analytics.png)
 - AI Insights
+  ![Home](assets/screenshots/AIinsights.png)
 - PDF Report
+  ![Home](assets/screenshots/report.png)
 - Data Cleaning
+  ![Home](assets/screenshots/cleaning.png)
+- AI Chat
+  ![Home](assets/screenshots/chat.png)
+  
 
 ---
 
