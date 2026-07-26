@@ -1,8 +1,8 @@
-# 📊 ReportFlow AI
+# 📊 InsightForge-AI
 
 > Transform messy datasets into clean, insightful, AI-powered reports in seconds.
 
-ReportFlow AI is a smart data analysis and reporting application built with **Python** and **Streamlit**. It helps users upload CSV datasets, analyze data quality, clean data, visualize trends, generate AI-powered insights, and export professional PDF reports—all through an intuitive web interface.
+InsightForge-AI is a smart data analysis and reporting application built with **Python** and **Streamlit**. It helps users upload CSV datasets, analyze data quality, clean data, visualize trends, generate AI-powered insights, and export professional PDF reports—all through an intuitive web interface.
 
 ---
 
